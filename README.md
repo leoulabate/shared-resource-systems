@@ -16,3 +16,7 @@ Sharing fails in predictable places. Nobody wants to knock on a stranger's door.
 ## Where it stands
 
 The design study is complete, including a working booking prototype. The next phase is field observation: watching real usage against the demand assumptions made on paper.
+
+## The product lens
+
+This is a two-sided product in miniature: residents who need trust and convenience, and a building that needs proof of value. The study covers the core product questions: demand validation, friction, trust and safety mechanics, and the metrics that decide whether the product earns its place.
