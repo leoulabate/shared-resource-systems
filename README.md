@@ -1,15 +1,18 @@
 # Shared Resource Systems
 
-A design research project on access over ownership in apartment and condo buildings.
+Every apartment building is full of drills used twice a year, carpet cleaners used twice ever, and projectors bought for a single evening. This project asks why we each own these things, and what a building would need for sharing to beat owning.
 
-## The question
-A resident needs a drill for ten minutes, a carpet cleaner for an afternoon, a projector for one evening. Buying for a single use is wasteful, borrowing is unreliable, and building staff end up fielding requests they cannot fill. Could a shared equipment library inside the building solve it, and what would make residents actually use it?
+## The design problem
 
-## What I studied
-- Resident needs: which items are needed rarely, briefly, and predictably
-- System design: a compartmented locker model with phone booking and PIN access, so no staff time is required
-- Trust mechanics: deposits, inspection on return, and what happens when something is lost
-- Measurement: a 30, 60 and 90 day usage reporting model to test whether the system earns its space
+Sharing fails in predictable places. Nobody wants to knock on a stranger's door. Building staff cannot run a lending desk on top of their real jobs. And one lost item poisons the whole idea. So the study focused on removing people from the loop entirely: a compartmented locker in a shared space, booked from a phone, opened with a one-time PIN, with inspection and a refundable hold handling the trust problem on return.
 
-## Status
-Design study with a working booking prototype. Findings are being written up.
+## What I examined
+
+- **Demand shape:** which items residents need rarely, briefly and predictably, the only profile sharing serves well
+- **Friction audit:** every step between wanting an item and holding it, and which steps kill the idea for a first-time user
+- **Trust mechanics:** deposits, condition checks and loss handling that protect the system without treating residents as suspects
+- **Proof:** a 30, 60 and 90 day reporting model, because a shared system should have to earn its floor space with usage data
+
+## Where it stands
+
+The design study is complete, including a working booking prototype. The next phase is field observation: watching real usage against the demand assumptions made on paper.
